@@ -3,7 +3,9 @@
 A real-time RFID-based payment and monitoring system built with ESP8266, Node.js, and MongoDB.
 
 ## 🚀 Live Dashboard
-The web dashboard is hosted and accessible at:
+**Server Link:** http://157.173.101.159:9270
+
+The web dashboard is deployed and accessible at:
 **[http://157.173.101.159:9270](http://157.173.101.159:9270)**
 
 ## 📦 Project Components
@@ -56,5 +58,5 @@ tap-to-pay/
 
 ---
 **Submission Metadata:**
-- **Public URL:** [https://github.com/Edouard144/tap-pay](https://github.com/Edouard144/tap-pay)
+- **Public URL:** [https://github.com/Alain-Barsime/tap-pay](https://github.com/Alain-Barsime/tap-pay)
 - **Live URL:** http://157.173.101.159:9270
